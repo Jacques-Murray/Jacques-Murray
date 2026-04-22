@@ -20,14 +20,12 @@ I prioritise performance and clear system design.
 
 ## Technical Stack
 
-|---|---|
-| Category | Technologies |
-| --- | --- |
-| Languages | Python, C#, Rust, GoLang, TypeScript, JavaScript |
-| Infrastructure | Docker, Ansible, Linux, Cloudflare |
-| Hardware | Raspberry Pi 5, Homelab environments |
-| Management | UV for Python package control |
-| --- | --- |
+| Category       | Technologies                                     |
+| -------------- | ------------------------------------------------ |
+| Languages      | Python, C#, Rust, GoLang, TypeScript, JavaScript |
+| Infrastructure | Docker, Ansible, Linux, Cloudflare               |
+| Hardware       | Raspberry Pi 5, Homelab environments             |
+| Management     | UV for Python package control                    |
 
 ## Engineering Standards
 
@@ -60,11 +58,11 @@ My work translates esoteric frameworks into functional code.
 ## GitHub Statistics
 
 <p align="left">
-  <img src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api%3Fusername%3DJacques-Murray%26show_icons%3Dtrue%26theme%3Dtransparent" alt="GitHub Stats" />
-  <img src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api/top-langs/%3Fusername%3DJacques-Murray%26layout%3Dcompact%26theme%3Dtransparent" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Jacques-Murray&show_icons=true&theme=transparent" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacques-Murray&layout=compact&theme=transparent" alt="Top Languages" />
 </p>
 
 ## Contact
 
-- LinkedIn Profile[https://www.linkedin.com/in/jacquesmurray]
+- [LinkedIn Profile](https://www.linkedin.com/in/jacquesmurray)
 - Location: Gauteng, South Africa
