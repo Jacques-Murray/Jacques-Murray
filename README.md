@@ -1,16 +1,59 @@
-## Hi there 👋
+**Jacques Morné Murray**
+**Senior Staff Software Engineer and System Architect**
 
-<!--
-**Jacques-Murray/Jacques-Murray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My work centers on technical design and system logic.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Technical Stack**
+
+| Language   | Tools          |
+| :--------- | :------------- |
+| Python     | Docker         |
+| C#         | Ansible        |
+| Rust       | Raspberry Pi 5 |
+| JavaScript | Linux          |
+| GoLang     | Cloudflare     |
+
+---
+
+**Engineering Standards**
+
+I apply strict principles to every project.
+I use UV for Python package management.
+My workflow follows these rules:
+
+- Spec-Driven Development
+- Test-Driven Development
+- Object-Oriented Programming
+- SOLID Principles
+- DRY Principles
+
+---
+
+**Current Development**
+
+I build tools for financial analysis and personality systems.
+
+- Binance trading bot with automated market analysis
+- Archetype matching system for relationship compatibility
+- Product synchronization tool for WooCommerce
+
+---
+
+**Homelab and Infrastructure**
+
+I maintain a personal network environment for testing.
+
+- Container management with Docker Compose
+- Automation through Ansible roles
+- Local DNS control via AdGuard Home
+
+---
+
+**Contact**
+
+Connect with me on LinkedIn.
+I am located in Gauteng, South Africa.
+
+What systems are you building today?
