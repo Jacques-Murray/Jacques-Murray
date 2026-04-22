@@ -1,60 +1,70 @@
-## Jacques Morné Murray
+# Jacques Morné Murray
 
-**Senior Staff Software Engineer and System Architect**
+Senior Staff Software Engineer and System Architect based in Gauteng, South Africa.
 
-My work centers on technical design and system logic.
+I lead IT operations for Xiquel Group and Ezra360.
 
----
+I am the founder of Lagari Group.
 
-**Technical Stack**
+## Professional Profile
 
-| Language   | Tools          |
-| :--------- | :------------- |
-| Python     | Docker         |
-| C#         | Ansible        |
-| Rust       | Raspberry Pi 5 |
-| JavaScript | Linux          |
-| GoLang     | Cloudflare     |
+I design systems focused on technical logic and architecture.
 
----
+My approach relies on strict engineering standards to ensure code quality.
 
-**Engineering Standards**
+I prioritise performance and clear system design.
 
-I apply strict principles to every project.
-I use UV for Python package management.
-My workflow follows these rules:
+- IT Manager for Xiquel Group and Ezra360
+- Focus on Shared Services and Infrastructure
+- Technical Leadership in System Architecture
+
+## Technical Stack
+
+|---|---|
+| Category | Technologies |
+| --- | --- |
+| Languages | Python, C#, Rust, GoLang, TypeScript, JavaScript |
+| Infrastructure | Docker, Ansible, Linux, Cloudflare |
+| Hardware | Raspberry Pi 5, Homelab environments |
+| Management | UV for Python package control |
+| --- | --- |
+
+## Engineering Standards
+
+I apply these principles to every repository and project.
 
 - Spec-Driven Development
 - Test-Driven Development
-- Object-Oriented Programming
 - SOLID Principles
 - DRY Principles
+- Object-Oriented Programming
 
----
+## Research and Logic Engines
 
-**Current Development**
+I build software to interpret complex data systems through mechanical logic.
 
-I build tools for financial analysis and personality systems.
+My work translates esoteric frameworks into functional code.
+
+- Mathematical engines for Astrology calculations
+- Logic systems for Human Design mapping
+- Algorithmic matching for MBTI and personality archetypes
+- Mechanical interpretations of personality data
+
+## Active Development
 
 - Binance trading bot with automated market analysis
-- Archetype matching system for relationship compatibility
-- Product synchronization tool for WooCommerce
+- WooCommerce product synchronisation tools
+- Personal infrastructure automation via Ansible
+- Network security management with AdGuard Home
 
----
+## GitHub Statistics
 
-**Homelab and Infrastructure**
+<p align="left">
+  <img src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api%3Fusername%3DJacques-Murray%26show_icons%3Dtrue%26theme%3Dtransparent" alt="GitHub Stats" />
+  <img src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api/top-langs/%3Fusername%3DJacques-Murray%26layout%3Dcompact%26theme%3Dtransparent" alt="Top Languages" />
+</p>
 
-I maintain a personal network environment for testing.
+## Contact
 
-- Container management with Docker Compose
-- Automation through Ansible roles
-- Local DNS control via AdGuard Home
-
----
-
-**Contact**
-
-Connect with me on LinkedIn.
-I am located in Gauteng, South Africa.
-
-What systems are you building today?
+- LinkedIn Profile[https://www.linkedin.com/in/jacquesmurray]
+- Location: Gauteng, South Africa
