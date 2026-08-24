@@ -55,13 +55,6 @@ My work translates esoteric frameworks into functional code.
 - Personal infrastructure automation via Ansible
 - Network security management with AdGuard Home
 
-## GitHub Statistics
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jacques-Murray&show_icons=true&theme=transparent" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacques-Murray&layout=compact&theme=transparent" alt="Top Languages" />
-</p>
-
 ## Contact
 
 - [LinkedIn Profile](https://www.linkedin.com/in/jacquesmurray)
